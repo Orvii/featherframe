@@ -1,0 +1,3 @@
+-- Looks for signs that are off while the player could see them. Run on the client during a playtest, with
+-- Featherframe started by the game. Every frame, after the module, each sign whose centre projects onto the screen,
+-- faces the camera and is larger than 3 pixels must be enabled.
